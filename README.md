@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/amankumarjaiswal08/LeetCode-Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amankumarjaiswal08/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/amankumarjaiswal08/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/amankumarjaiswal08/LeetCode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/amankumarjaiswal08/LeetCode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/amankumarjaiswal08/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -382,4 +383,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/amankumarjaiswal08/LeetCode-Solutions/tree/master/0133-clone-graph) |
 | [0547-number-of-provinces](https://github.com/amankumarjaiswal08/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/amankumarjaiswal08/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
